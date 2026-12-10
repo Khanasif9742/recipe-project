@@ -1,0 +1,42 @@
+.search-bar {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.search-bar .input {
+  width: 65%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-bar .btn{
+    padding: 0.8rem 1rem;
+    background: #ff8a00;;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.clear-btn {
+    
+    position: absolute;
+    right: 20%;
+    top: 50%;
+    transform: translateY(-50%);  
+    background: transparent;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #999;
+    transition:  0.3s ease;
+}
+
+.clear-btn:hover {
+    color: #ff8a00;
+}

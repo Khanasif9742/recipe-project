@@ -1,0 +1,209 @@
+.modal{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.modal-full{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 95vw;
+    height: 95vh;
+    display: flex;
+    flex-direction: column; 
+    overflow : hidden;
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+
+}
+
+@keyframes fadeIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-btn{
+    position: absolute;
+    top:16px;
+    right: 20px;
+    background:#ff4d4d;
+    border: none;
+    color: #fff;
+    font-size: 1.4rem;
+    padding: 8px 12px;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.3s;
+}
+
+.close-btn:hover{
+    background-color: #ff1a1a;
+    transform: scale(1.1);
+}
+
+.modal-body{
+    display: flex;
+    flex: 1;
+    height: 100%;
+
+}
+
+.modal-image{
+    flex: 1.1;
+    height: 100%;
+    background:#fafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-image img{
+    width: 100%;
+   height: 100%;
+    object-fit: cover;
+}
+
+.modal-details{
+    flex: 1.5;
+    padding: 2rem 3rem;
+    overflow-y: auto;
+    color: #333;
+}
+
+.modal-details h2{
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #111;
+}
+
+.modal-details p{
+    margin-bottom: 0.5rem 0;
+    line-height: 1.6;
+}
+
+.ingredients-section{
+    margin-top: 1.5rem;
+}
+
+.ingredients-section h3{
+    margin-bottom: 0.5rem;
+}
+
+.ingredients-section ul{
+    list-style-type: disc;
+    padding-left: 1.2rem;
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0.4rem;
+}
+
+.ingredients{
+    margin-top: 1.8rem;
+
+}
+.ingredients h3{
+    margin-bottom: 0.6rem;
+    color: #222;
+
+}
+.ingredients ol{
+    padding-left: 1.5rem;
+    line-height: 1.6;
+    counter-reset: step;
+}
+.ingredients li{
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #444;
+}
+.youtube-link{
+    margin-top: 1.2rem;
+    display: inline-block;
+    color: white;
+    background-color: #ff4d4d;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+
+}
+.youtube-link:hover{
+    background-color: #ff1a1a;
+    transform: scale(1.05);
+}
+
+@media (max-width : 850px) {
+    .modal-body{
+        flex-direction: column;
+    }
+    .modal-image{
+        height: 40%;
+    }
+    .modal-details{
+        height: 60%;
+        padding: 1.5rem;
+    }
+    .modal-full{
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+    
+    
+}
+
+@media(max-width:750px){
+    .modal-card{
+        flex-direction: column;
+        max-height: 90vh;
+        overflow-y: auto;
+
+    }
+    .modal-image{
+        max-width: 100%;
+
+    }
+}
+@media(max-width:700px){
+    .modal-content{
+        flex-direction: column;
+        text-align: center;
+
+    }
+    .modal-image img{
+        width: 100%;
+
+    }
+}
+@media(max-width:480px){
+    .modal-image{
+        border-bottom: 1px solid black;
+    }
+    .modal-image img{
+        width: 300px;
+        height: 300px;
+        border-radius: 10px;
+        margin-right: 50px;
+        
+
+    }
+}

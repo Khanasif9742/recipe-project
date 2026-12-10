@@ -1,0 +1,26 @@
+.selection h2 {
+  text-align: start;
+  margin-top: 2rem;
+  font-size: 1.6rem;
+  margin-left: 20px;
+}
+
+
+
+.Recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+.load-more {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.5rem 1.5rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
